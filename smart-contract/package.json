@@ -1,0 +1,25 @@
+{
+  "name": "erc20-token-backend",
+  "version": "1.0.0",
+  "description": "ERC-20 token smart contract project",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test"
+  },
+  "keywords": [
+    "ethereum",
+    "smart-contracts",
+    "erc20",
+    "hardhat"
+  ],
+  "author": "Web3 Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "hardhat": "^2.19.0",
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
